@@ -1,3 +1,5 @@
+## **Please note that this repository is a legacy version for SCALE-Sim v3 multi-core feature and will not be maintained. Please post your issues/pull requests to the [main repository](https://github.com/scalesim-project/SCALE-Sim).** ##
+
 # Krittika (Pleiades)
 Mult-core ML Accelerator simulator
 
